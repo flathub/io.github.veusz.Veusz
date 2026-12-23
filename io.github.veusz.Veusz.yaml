@@ -109,8 +109,8 @@ modules:
       - --with-drivers=FILES
     sources:
       - type: archive
-        url: https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostscript-10.08.0.tar.xz
-        sha256: c20492bc8ebb96c87fa2e52a0926e1cda8cde95d66145e018ac713fed5da38cf
+        url: https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostscript-10.08.1.tar.xz
+        sha256: d0fd005b1c4bdefdc7f4810c944854475579cd0d64dfdb4aca45203d8744eca8
         x-checker-data:
           type: anitya
           project-id: 1157
@@ -172,8 +172,8 @@ modules:
         pip3 install --no-index --no-build-isolation --prefix=${FLATPAK_DEST} .
     sources:
       - type: archive
-        url: https://files.pythonhosted.org/packages/42/d0/e31af328165497a569e403cbf5545fce7899be5c43a20ff3f23f2753185d/iminuit-2.33.0.tar.gz
-        sha256: 275f3daa1d4f8c33579b96276d7c5fb680a7cfb6fb8bea9a4245a1500d5d328b
+        url: https://files.pythonhosted.org/packages/ef/bc/e95bcd7249b638e33290a9199c0ebd7f901ac1ac7d0bdce99f22b78c99f7/iminuit-2.34.0.tar.gz
+        sha256: bfd6b5164244ed836c6971e885dae63407e318a539dbf39918443d450a303a91
         x-checker-data:
           type: pypi
           name: iminuit
